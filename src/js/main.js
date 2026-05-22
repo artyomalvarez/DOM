@@ -1,5 +1,32 @@
-// --- TUS PRÁCTICAS AQUÍ ABAJO ---
-console.log("DOM Playground listo para practicar 🚀")
+/* // PESCA DEL DIA 
+const nuevaTarea  = document.getElementById("item-input");
+const listasDeTareas = document.getElementById("dynamic-list")
+const subirAñadir = document.getElementById("add-item")
+
+// _____ GESTION DE LISTAS______//
+
+subirAñadir.addEventListener("click", () => {
+    const textoTarea = nuevaTarea.value
+    if(textoTarea === "") return
+    const liCreator = document.createElement("li")
+    liCreator.textContent = textoTarea
+    const botonElminar = document.createElement("button")
+    botonElminar.textContent = "Eliminar"
+    liCreator.appendChild(botonElminar)
+    botonElminar.addEventListener("click", () => {
+        liCreator.remove()
+        setTimeout(() => {
+            alert("tarea eliminada")
+        }, 1000);
+        
+    })
+
+    listasDeTareas.appendChild(liCreator)
+    nuevaTarea.value = ""
+})
+
+
+
 //PESCAS DEL DIA    
 const decremento = document.getElementById("decrement")
 const incremento = document.getElementById("increment")
@@ -7,39 +34,7 @@ const resetear = document.getElementById("reset")
 const variableCambio = document.getElementById("counter-display")
 let numeroVariable = 0 
 
-/* esta parte lo e echo con textContent */
-
-/* // incrmentar el numero 
-incremento.addEventListener("click" ,() => {
-numeroVariable++
-variableCambio.textContent = numeroVariable
-if(numeroVariable >= 0 ){
-    variableCambio.style.color = "var(--text-main)"
-}
-}) 
-
-
-//decremetar el numero 
-decremento.addEventListener("click", () => {
-numeroVariable--
-variableCambio.textContent = numeroVariable
-if (numeroVariable < 0 ){
-    variableCambio.style.color = "red"
-}
-})
-
-//resetear 
-resetear.addEventListener("click", () => {
-numeroVariable = 0
-if(numeroVariable === 0 ){
-    variableCambio.style.color = "var(--text-main)"
-}
-variableCambio.textContent = numeroVariable
-
-}) */
-
-
-function actualizarPantalla() {
+/* function actualizarPantalla() {
     variableCambio.textContent = numeroVariable;
     // Usamos un operador ternario para decidir el color en una sola línea
     variableCambio.style.color = numeroVariable < 0 ? "red" : (numeroVariable === 5 ? "yellow" : "var(--text-main)");
@@ -59,12 +54,18 @@ decremento.addEventListener("click", () => {
 resetear.addEventListener("click", () => {
     numeroVariable = 0;
     actualizarPantalla();
-});
+}); */ 
 
 
+/* // Pesca del dia 
+const togle = document.getElementById("toggle-dark");
 
 
+togle.addEventListener("click", () => {
+const check = document.body.classList.toggle("dark-mode")
+
+togle.textContent = check ? "Modo Claro": "Modo Oscuro"
 
 
-
+})  */
 
