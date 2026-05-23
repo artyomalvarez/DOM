@@ -1,4 +1,4 @@
-/* // PESCA DEL DIA 
+// PESCA DEL DIA 
 const nuevaTarea  = document.getElementById("item-input");
 const listasDeTareas = document.getElementById("dynamic-list")
 const subirAñadir = document.getElementById("add-item")
@@ -34,7 +34,7 @@ const resetear = document.getElementById("reset")
 const variableCambio = document.getElementById("counter-display")
 let numeroVariable = 0 
 
-/* function actualizarPantalla() {
+ function actualizarPantalla() {
     variableCambio.textContent = numeroVariable;
     // Usamos un operador ternario para decidir el color en una sola línea
     variableCambio.style.color = numeroVariable < 0 ? "red" : (numeroVariable === 5 ? "yellow" : "var(--text-main)");
@@ -54,10 +54,10 @@ decremento.addEventListener("click", () => {
 resetear.addEventListener("click", () => {
     numeroVariable = 0;
     actualizarPantalla();
-}); */ 
+}); 
 
 
-/* // Pesca del dia 
+ // Pesca del dia 
 const togle = document.getElementById("toggle-dark");
 
 
@@ -67,5 +67,12 @@ const check = document.body.classList.toggle("dark-mode")
 togle.textContent = check ? "Modo Claro": "Modo Oscuro"
 
 
-})  */
+})  
+
+const key = document.getElementById("name-input")
+const keybord = document.getElementById("user-name")
+key.addEventListener("input", (e) => {
+keybord.textContent = e.target.value
+})
+
 
